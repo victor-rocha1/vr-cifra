@@ -1,0 +1,8 @@
+# Ignorar outras pastas - apenas vr-cifra será versionado
+cadastro-vue/
+cadastro_laravel/
+juntar_txt/
+linkhub/
+n8n-evo-docker-starter/
+portifolio-victor/
+premier_feet_podologia/
