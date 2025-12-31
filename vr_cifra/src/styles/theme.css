@@ -1,0 +1,23 @@
+:root {
+  /* FUNDOS */
+  --fundo-claro: #f5f5f5;
+  --fundo-escuro: #121212;
+
+  /* TEXTO — FUNDO CLARO */
+  --texto-principal-fundo-claro: #111111;
+  --texto-secundario-fundo-claro: #888888;
+
+  /* TEXTO — FUNDO ESCURO */ 
+  --texto-principal-fundo-escuro: #ffffff;
+  --texto-secundario-fundo-escuro: #cccccc;
+
+  /* ELEMENTOS */
+  --bordas: #e5e5e5;
+  --acorde: #e65c00;
+  --ui-destaque: #0cc0df;
+  --danger: #f90000;
+
+  /* FONTES */
+  --fonte-principal: "Inter", system-ui, sans-serif;
+  --letra-musica: "Inter", system-ui, sans-serif;
+}
